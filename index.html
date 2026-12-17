@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HealthNest - Lab Tests at Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">🏠 Free home sample collection on orders above ₹500 &nbsp;|&nbsp; ⏱ Digital reports in 24-48 hrs</div>
+<header><div class="wrap hb">
+  <div class="logo" onclick="go('home')">Health<b>Nest</b></div>
+  <nav id="nav"></nav>
+  <div class="hr"><span id="acct"></span><button class="cartb" onclick="openCart()">🛒 Cart (<span id="cc">0</span>)</button></div>
+</div></header>
+<main id="main"></main>
+<footer><div class="wrap">HealthNest is a demo project. Prices, tests, doctors, clinics and reports are sample data, and no real bookings or payments are made. Report values are random examples and are not medical advice.</div></footer>
+<div id="drawer"></div>
+<div id="modal" onclick="if(event.target===this)closeModal()"><div class="mbox" id="mbox"></div></div>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
